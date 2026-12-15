@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>복리 계산기 개인정보처리방침</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1f2933; --muted: #5f6b7a; --line: #d9dee5; --bg: #ffffff; --soft: #f5f7fa; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #e6e9ee; --muted: #a3adba; --line: #39414c; --bg: #15191f; --soft: #1d232b; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.7 system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 36px 0 8px; padding-top: 12px; border-top: 1px solid var(--line); }
+  p, li { margin: 6px 0; }
+  .meta { color: var(--muted); margin: 0 0 24px; }
+  .note { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: .95rem; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--soft); font-weight: 600; }
+  .scroll { overflow-x: auto; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+<h1>복리 계산기 개인정보처리방침</h1>
+<p class="meta">앱 패키지: com.compoundcalc.app · 시행일: 2026년 12월 15일</p>
+
+<p>하이카콤(이하 "운영자")은 「개인정보 보호법」 등 관련 법령을 지키며, Android 앱 "복리 계산기"(이하 "앱")를 이용하는 분의 개인정보를 다음과 같이 처리합니다.</p>
+
+<div class="note">
+  <p><strong>요약</strong></p>
+  <ul>
+    <li>복리 계산은 기기 안에서만 처리하며, 입력한 금액·수익률·기간은 서버로 보내지 않습니다.</li>
+    <li>회원가입·로그인이 없으며, 이름·이메일·전화번호를 받지 않습니다.</li>
+    <li>"개발자에게 문의"를 이용할 때만 문의 내용이 서버로 전송되며, 서버에는 암호화해 저장하고 짧은 기간 뒤 삭제합니다.</li>
+    <li>계산기 화면 아래에 Google AdMob 광고가 표시되며, Google 이 광고 ID 를 수집할 수 있습니다.</li>
+  </ul>
+</div>
+
+<h2>1. 처리하는 개인정보 항목과 목적</h2>
+<div class="scroll">
+<table>
+  <tr><th>구분</th><th>항목</th><th>목적</th><th>수집 시점</th></tr>
+  <tr><td>복리 계산</td><td>수집하지 않음(입력값과 화면 설정은 기기 안에만 저장)</td><td>-</td><td>-</td></tr>
+  <tr><td>문의(선택)</td><td>앱이 무작위로 만든 기기 식별 키(공개키), 문의·답변 내용, 첨부한 사진, 접속 기록(IP 주소, 요청 시각)</td><td>문의 접수와 답변, 이 기기 인증, 부정 이용 방지</td><td>문의 기능을 처음 사용할 때</td></tr>
+  <tr><td>음성 문의(선택)</td><td>통화 중 음성(실시간 전달만 하며 녹음·저장하지 않음), 통화 시각·길이 기록</td><td>음성으로 문의 응대</td><td>통화할 때</td></tr>
+  <tr><td>답변 알림(선택)</td><td>푸시 알림 토큰(Firebase Cloud Messaging)</td><td>답변 도착 알림</td><td>설정에서 알림을 켤 때</td></tr>
+  <tr><td>광고</td><td>광고 ID, 기기·앱 정보, 광고 조회·클릭 정보(Google 이 수집)</td><td>광고 제공·측정, 부정 클릭 방지</td><td>계산기 화면이 표시될 때</td></tr>
+</table>
+</div>
+<p>사진은 보내기 전에 기기에서 크기를 줄이고 위치 정보 등 촬영 정보(EXIF)를 지운 뒤 전송합니다. 지문 정보는 휴대전화의 잠금 기능으로만 확인하며 앱이나 서버로 전달되지 않습니다.</p>
+
+<h2>2. 보유 기간과 파기</h2>
+<div class="scroll">
+<table>
+  <tr><th>항목</th><th>서버 보관 기간</th></tr>
+  <tr><td>문의·답변 메시지</td><td>상대가 받은 뒤 7일, 받지 못한 경우에도 최대 30일 뒤 자동 삭제</td></tr>
+  <tr><td>사진</td><td>서버에 올린 뒤 72시간 안에 자동 삭제</td></tr>
+  <tr><td>음성</td><td>저장하지 않음</td></tr>
+  <tr><td>보안·접속 기록</td><td>30일</td></tr>
+  <tr><td>기기 식별 키, 알림 토큰, 별명</td><td>문의 내역 전체 삭제 또는 알림 끄기 때까지</td></tr>
+</table>
+</div>
+<p>서버에서 삭제된 뒤에도 대화 기록은 이용자의 기기에만 암호화되어 남으며, 앱을 지우면 함께 지워집니다. 보관 기간이 끝난 정보는 복구할 수 없는 방법으로 지체 없이 삭제합니다.</p>
+
+<h2>3. 제3자 제공</h2>
+<p>운영자는 이용자의 개인정보를 제3자에게 제공하지 않습니다. 다만 법령에 따라 수사기관 등이 적법한 절차로 요구하는 경우는 예외로 합니다.</p>
+
+<h2>4. 처리 위탁과 국외 이전</h2>
+<p>앱 기능을 제공하기 위해 다음 업체의 서비스를 이용합니다. 각 업체는 해당 기능을 위해서만 정보를 처리합니다.</p>
+<div class="scroll">
+<table>
+  <tr><th>업체</th><th>위탁 업무</th><th>이전되는 항목</th><th>이전 국가 · 방법</th></tr>
+  <tr><td>Google LLC</td><td>광고 제공(AdMob), 푸시 알림 전달(Firebase Cloud Messaging)</td><td>광고 ID·기기 정보, 알림 토큰</td><td>미국 등 · 앱 이용 시 네트워크로 전송</td></tr>
+  <tr><td>Cloudflare, Inc.</td><td>음성 통화 중계(기기끼리 바로 연결되지 않을 때)</td><td>암호화된 음성 데이터(저장하지 않음), IP 주소</td><td>미국 등 · 통화 시 네트워크로 전송</td></tr>
+</table>
+</div>
+<p>국외 이전을 원하지 않으면 문의·알림 기능을 사용하지 않으면 됩니다. 이 경우에도 복리 계산은 그대로 이용할 수 있습니다. 광고에 대해서는 아래 6항을 참고하세요.</p>
+
+<h2>5. 이용자의 권리와 삭제 방법</h2>
+<ul>
+  <li><strong>앱에서 삭제:</strong> 설정 &gt; 개발자에게 문의 &gt; 문의 내역 및 답변 &gt; 메뉴 &gt; <strong>문의 내역 전체 삭제</strong>를 누르면 이 기기로 남긴 문의와 관련 서버 데이터가 모두 삭제됩니다.</li>
+  <li><strong>알림 끄기:</strong> 설정 &gt; 알림에서 끄면 서버의 알림 토큰이 삭제됩니다.</li>
+  <li><strong>앱 밖에서 요청:</strong> 앱을 이미 지웠거나 앱에서 삭제할 수 없으면 아래 연락처로 열람·정정·삭제·처리정지를 요청할 수 있습니다. 로그인이 없으므로, 요청 시 문의한 날짜와 문의 내용 일부를 알려 주시면 확인 후 10일 안에 처리합니다.</li>
+</ul>
+
+<h2>6. 광고와 광고 ID</h2>
+<p>계산기 화면 아래에 Google AdMob 배너 광고가 표시됩니다. 문의 화면에는 광고를 표시하지 않으며, 문의 내용은 광고에 사용하지 않습니다. Google 의 정보 처리에는 <a href="https://policies.google.com/privacy" rel="noopener">Google 개인정보처리방침</a>이 적용되며, Google 이 파트너 앱의 정보를 어떻게 쓰는지는 <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">이 페이지</a>에서 확인할 수 있습니다.</p>
+<p>광고 ID 는 휴대전화 <strong>설정 &gt; 개인정보 보호(또는 Google) &gt; 광고</strong>에서 재설정하거나 삭제할 수 있으며, 삭제하면 맞춤 광고에 쓰이지 않습니다.</p>
+
+<h2>7. 알림</h2>
+<p>알림은 기본적으로 꺼져 있습니다. 켜면 문의 답변이 도착했을 때, 내용을 보호하기 위해 답변 내용 대신 일반 계산 안내 문구로 소리 없이 표시합니다. 알림을 누르면 계산기 첫 화면이 열립니다.</p>
+
+<h2>8. 안전성 확보 조치</h2>
+<ul>
+  <li>모든 통신은 HTTPS(TLS)로 암호화합니다.</li>
+  <li>문의·답변·사진은 서버에 암호화해 저장하고, 위 보관 기간이 지나면 자동 삭제합니다.</li>
+  <li>기기에 남는 대화 기록과 사진은 휴대전화 보안 저장소(Android Keystore)의 키로 암호화합니다.</li>
+  <li>채팅으로 이어진 문의는 PIN 또는 지문으로 잠그고, 화면 캡처를 막습니다.</li>
+  <li>앱 데이터는 휴대전화 백업에 포함하지 않습니다.</li>
+</ul>
+<p>운영자(개발자)는 문의에 답하기 위해 서버에 있는 문의 내용을 볼 수 있습니다.</p>
+
+<h2>9. 아동의 개인정보</h2>
+<p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알고 수집하지 않습니다.</p>
+
+<h2>10. 개인정보 보호책임자</h2>
+<ul>
+  <li>운영자: 하이카콤</li>
+  <li>개인정보 보호책임자: 대표</li>
+  <li>이메일: <a href="mailto:labs.app.ads@gmail.com">labs.app.ads@gmail.com</a></li>
+</ul>
+<p>개인정보 침해에 대한 상담이 필요하면 개인정보침해신고센터(국번 없이 118, privacy.kisa.or.kr), 개인정보분쟁조정위원회(1833-6972, www.kopico.go.kr)에도 문의할 수 있습니다.</p>
+
+<h2>11. 방침의 변경</h2>
+<p>이 방침을 바꾸면 시행 7일 전에 이 페이지와 앱 업데이트 안내로 알립니다. 이전 방침은 요청하면 받아 보실 수 있습니다.</p>
+</main>
+</body>
+</html>
